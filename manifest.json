@@ -1,0 +1,10 @@
+{
+  "type": "preload-native",
+  "name": "webscreen",
+  "author": "danielzinn/claude",
+  "version": "1.0.23",
+  "entry": "webscreen.so",
+  "minecraft_versions": [
+    "1.26.*"
+  ]
+}
